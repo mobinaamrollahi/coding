@@ -59,6 +59,8 @@
 
     \item To find the \textbf{minimum window substring} among all valid windows collected in a list, use \texttt{min(results, key=len)}, which returns the shortest string in a single pass rather than tracking a minimum length variable manually.
 
+    \item To \textbf{validate a binary search tree}, recurse with an open interval \texttt{(low, high)} that starts at \texttt{(-inf, inf)} and require \texttt{low < node.val < high} at every node, passing \texttt{(low, node.val)} to the left child and \texttt{(node.val, high)} to the right child, so that each node is checked against the bounds set by all of its ancestors rather than only its parent.
+
 \end{itemize}
 
 \section{LeetCode Practice}
