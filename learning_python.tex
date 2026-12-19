@@ -61,6 +61,8 @@
 
     \item To \textbf{validate a binary search tree}, recurse with an open interval \texttt{(low, high)} that starts at \texttt{(-inf, inf)} and require \texttt{low < node.val < high} at every node, passing \texttt{(low, node.val)} to the left child and \texttt{(node.val, high)} to the right child, so that each node is checked against the bounds set by all of its ancestors rather than only its parent.
 
+    \item A positive integer \texttt{n} is a \textbf{power of two} exactly when its binary representation contains a single 1 bit, so \texttt{n > 0 and n \& (n - 1) == 0} checks it in O(1) time, because subtracting 1 turns that lone 1 into a 0 and every 0 below it into a 1, leaving no bits in common.
+
 \end{itemize}
 
 \section{LeetCode Practice}
