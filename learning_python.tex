@@ -63,6 +63,8 @@
 
     \item A positive integer \texttt{n} is a \textbf{power of two} exactly when its binary representation contains a single 1 bit, so \texttt{n > 0 and n \& (n - 1) == 0} checks it in O(1) time, because subtracting 1 turns that lone 1 into a 0 and every 0 below it into a 1, leaving no bits in common.
 
+    \item \textbf{\texttt{combinations(nums, r)}} (imported with \texttt{from itertools import combinations}) yields every subset of size \texttt{r}, so the nested loop \texttt{for r in range(len(nums) + 1): for subset in combinations(nums, r):} goes through all $2^n$ subsets of the list, including the empty one.
+
 \end{itemize}
 
 \section{LeetCode Practice}
@@ -189,7 +191,7 @@
 \href{https://leetcode.com/problems/n-ary-tree-postorder-traversal/}{590. N-ary Tree Postorder Traversal} & Easy & Dec~18 & $\star$ & \\
 \href{https://leetcode.com/problems/n-ary-tree-level-order-traversal/}{429. N-ary Tree Level Order Traversal} & Medium & Dec~18 & $\star$ & \\
 \href{https://leetcode.com/problems/binary-tree-paths/}{257. Binary Tree Paths} & Easy & Dec~18 & $\star$ & \\
-\href{https://leetcode.com/problems/sum-of-all-subset-xor-totals/}{1863. Sum of All Subset XOR Totals} & Easy & Dec~19 & & \\
+\href{https://leetcode.com/problems/sum-of-all-subset-xor-totals/}{1863. Sum of All Subset XOR Totals} & Easy & Dec~19 & $\star$ & \\
 \href{https://leetcode.com/problems/binary-watch/}{401. Binary Watch} & Easy & Dec~19 & & \\
 \href{https://leetcode.com/problems/subsets/}{78. Subsets} & Medium & Dec~20 & & \\
 \href{https://leetcode.com/problems/permutations/}{46. Permutations} & Medium & Dec~20 & & \\
