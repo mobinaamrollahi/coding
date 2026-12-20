@@ -65,6 +65,8 @@
 
     \item \textbf{\texttt{combinations(nums, r)}} (imported with \texttt{from itertools import combinations}) yields every subset of size \texttt{r}, so the nested loop \texttt{for r in range(len(nums) + 1): for subset in combinations(nums, r):} goes through all $2^n$ subsets of the list, including the empty one.
 
+    \item \textbf{\texttt{n.bit\_count()}} (Python 3.10+) returns the number of 1 bits in the binary representation of the integer \texttt{n}, so \texttt{(13).bit\_count()} returns \texttt{3} because 13 is \texttt{1101} in binary.
+
 \end{itemize}
 
 \section{LeetCode Practice}
@@ -192,7 +194,7 @@
 \href{https://leetcode.com/problems/n-ary-tree-level-order-traversal/}{429. N-ary Tree Level Order Traversal} & Medium & Dec~18 & $\star$ & \\
 \href{https://leetcode.com/problems/binary-tree-paths/}{257. Binary Tree Paths} & Easy & Dec~18 & $\star$ & \\
 \href{https://leetcode.com/problems/sum-of-all-subset-xor-totals/}{1863. Sum of All Subset XOR Totals} & Easy & Dec~19 & $\star$ & \\
-\href{https://leetcode.com/problems/binary-watch/}{401. Binary Watch} & Easy & Dec~19 & & \\
+\href{https://leetcode.com/problems/binary-watch/}{401. Binary Watch} & Easy & Dec~19 & $\star$ & \\
 \href{https://leetcode.com/problems/subsets/}{78. Subsets} & Medium & Dec~20 & & \\
 \href{https://leetcode.com/problems/permutations/}{46. Permutations} & Medium & Dec~20 & & \\
 \href{https://leetcode.com/problems/combination-sum/}{39. Combination Sum} & Medium & Dec~20 & & \\
